@@ -1,0 +1,7 @@
+archive/
+.idea/
+
+tree.txt
+
+__pycache__/
+venv/
